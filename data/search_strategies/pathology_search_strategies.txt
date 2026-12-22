@@ -1,0 +1,35 @@
+PubMed search, pathology research in the Amazon and the Guiana Shield (run 2 December 2026; 4,264 records)
+
+#1 Pathology (P): Pathology"[Mesh] OR "Pathology Department, Hospital"[Mesh] OR "Pathologists"[Mesh] OR "Autopsy"[Mesh] OR "Telepathology"[Mesh] OR "Cytodiagnosis"[Mesh] OR "Immunohistochemistry"[Mesh] OR "Biopsy"[Majr] OR "Papanicolaou Test"[Mesh] OR histopatholog*[tiab] OR "anatomic pathology"[tiab] OR "anatomical pathology"[tiab] OR "surgical pathology"[tiab] OR cytopatholog*[tiab] OR dermatopatholog*[tiab] OR neuropatholog*[tiab] OR immunohistochem*[tiab] OR pathologist*[tiab] OR autops*[tiab] OR necrops*[tiab] OR "post-mortem"[tiab] OR postmortem[tiab] OR "minimally invasive tissue sampling"[tiab] OR anatomopatolog*[tiab] OR anatomopathol*[tiab] OR histopatolog*[tiab] OR "anatomia patologica"[tiab] OR "anatomie pathologique"[tiab] OR biopsy[ti] OR biopsies[ti] OR histolog*[ti] OR cytolog*[ti]
+
+#2 Pathology department affiliation (U): pathology[ad] OR pathologie[ad] OR patologia[ad] OR anatomopatologia[ad] OR "anatomia patologica"[ad] OR "anatomie pathologique"[ad] OR "anatomie et cytologie pathologiques"[ad]
+
+#3 Place in title/abstract or MeSH (G): Amazon[tiab] OR Amazonia[tiab] OR Amazonian[tiab] OR "Legal Amazon"[tiab] OR "Guiana Shield"[tiab] OR "Guyana Shield"[tiab] OR Guianas[tiab] OR "French Guiana"[Mesh] OR "French Guiana"[tiab] OR "French Guyana"[tiab] OR Guyane[tiab] OR Cayenne[tiab] OR "Suriname"[Mesh] OR Suriname[tiab] OR Surinam[tiab] OR Surinamese[tiab] OR Paramaribo[tiab] OR "Guyana"[Mesh] OR Guyana[tiab] OR Guyanese[tiab] OR Amazonas[tiab] OR "Para state"[tiab] OR "state of Para"[tiab] OR "estado do Para"[tiab] OR "Para Brazil"[tiab] OR "Acre state"[tiab] OR "state of Acre"[tiab] OR "estado do Acre"[tiab] OR Amapa[tiab] OR Rondonia[tiab] OR Roraima[tiab] OR "Mato Grosso"[tiab] OR Maranhao[tiab] OR Tocantins[tiab] OR Manaus[tiab] OR Belem[tiab] OR Santarem[tiab] OR Macapa[tiab] OR "Porto Velho"[tiab] OR "Rio Branco"[tiab] OR "Boa Vista"[tiab] OR Iquitos[tiab] OR Loreto[tiab] OR Ucayali[tiab] OR Pucallpa[tiab] OR "Madre de Dios"[tiab] OR "Puerto Maldonado"[tiab] OR Putumayo[tiab] OR Caqueta[tiab] OR Guainia[tiab] OR Vaupes[tiab] OR Guaviare[tiab] OR "departamento del Beni"[tiab] OR "Beni Bolivia"[tiab] OR "departamento de Pando"[tiab] OR "Pando Bolivia"[tiab] OR "estado Bolivar"[tiab] OR "Bolivar state"[tiab] OR "Ciudad Bolivar"[tiab] OR "Delta Amacuro"[tiab]
+
+#4 Regional author affiliation (A): Cayenne[ad] OR "French Guiana"[ad] OR Guyane[ad] OR Paramaribo[ad] OR Suriname[ad] OR "University of Guyana"[ad] OR Manaus[ad] OR Belem[ad] OR Macapa[ad] OR "Boa Vista"[ad] OR "Porto Velho"[ad] OR "Rio Branco"[ad] OR Iquitos[ad]
+
+#5 Exclusions (X): "Amazon Mechanical Turk"[tiab] OR "Mechanical Turk"[tiab] OR MTurk[tiab] OR "Amazon Web Services"[tiab] OR "Amazon.com"[tiab] OR "Plant Diseases"[Mesh] OR "Pathology, Plant"[Mesh]
+
+Final: (#1 OR (#2 AND #4)) AND (#3 OR #4) NOT #5
+Topic route 3,061; affiliation route 1,467 (247 in both); 17 excluded by #5.
+
+----------------------------------------------------------------------
+OpenAlex (2 December 2026; 7,035 unique records from 21 arms, page paging, no key)
+P1 = histopathology/anatomic, surgical, cyto-, dermato-, neuro-, telepathology terms in EN/PT/ES/FR
+P2 = immunohistochemistry, pathologist(s), autopsy, necropsy, post-mortem, minimally invasive tissue sampling, Papanicolaou, cervical cytology, citologia oncotica
+B  = biopsy terms (title only)
+U  = pathology department in raw affiliation (pathology, pathologie, patologia, anatomia patologica, anatomie pathologique, anatomopatologia)
+G1-G3 = same place packets as the nursing review; CITIES = Manaus, Belem, Macapa, Boa Vista, Porto Velho, Rio Branco, Santarem, Iquitos, Cayenne, Paramaribo
+Arms: P1/P2 AND G (title+abstract); B (title) + G; U + G; P1/P2 + author in GF/SR/GY; P1/P2 + author in a regional city; U AND CITIES; U + GF/SR/GY;
+      OpenAlex subfield "Pathology and Forensic Medicine" (2734) + G.
+
+LILACS (VHL portal, database filter LILACS; 646 records)
+(tw:(histopatolog* OR histopathol* OR anatomopatolog* OR anatomopathol* OR "anatomia patologica" OR "anatomía patológica" OR "anatomic pathology" OR "surgical pathology" OR "patologia cirurgica" OR citopatolog* OR cytopathol* OR imunohistoquim* OR "imuno-histoquimica" OR inmunohistoquim* OR immunohistochem* OR autops* OR necrops* OR patologista* OR patologo* OR pathologist* OR dermatopatolog* OR dermatopathol* OR neuropatolog* OR neuropathol* OR papanicolaou OR "citologia oncotica" OR telepatolog* OR ti:biops*) OR mh:("Patologia" OR "Autopsia" OR "Imuno-Histoquímica" OR "Citodiagnóstico" OR "Teste de Papanicolaou" OR "Departamento Hospitalar de Patologia" OR "Telepatologia" OR "Patologistas"))
+AND tw:(amazon* OR "guiana francesa" OR "guayana francesa" OR "french guiana" OR guyane OR suriname OR surinam OR guyana OR "guiana shield" OR amazonas OR "estado do para" OR "estado do pará" OR "estado do acre" OR amapa OR amapá OR rondonia OR rondônia OR roraima OR "mato grosso" OR maranhao OR maranhão OR tocantins OR manaus OR belem OR belém OR santarem OR santarém OR macapa OR macapá OR "porto velho" OR "rio branco" OR "boa vista" OR iquitos OR loreto OR ucayali OR pucallpa OR "madre de dios" OR "puerto maldonado" OR putumayo OR caqueta OR caquetá OR guainia OR vaupes OR guaviare OR "delta amacuro")
+AND NOT tw:("mato grosso do sul")
+
+SciELO (search.scielo.org, all indexes; 326 records)
+(histopatolog$ OR histopathol$ OR anatomopatolog$ OR anatomopathol$ OR "anatomia patologica" OR "anatomic pathology" OR "surgical pathology" OR "patologia cirurgica" OR citopatolog$ OR cytopathol$ OR imunohistoquim$ OR "imuno-histoquimica" OR inmunohistoquim$ OR immunohistochem$ OR autops$ OR necrops$ OR patologista OR patologistas OR patologo OR patologos OR pathologist OR pathologists OR dermatopatolog$ OR dermatopathol$ OR neuropatolog$ OR neuropathol$ OR papanicolaou OR "citologia oncotica" OR ti:biops$)
+AND (same place terms as LILACS, with $ truncation) AND NOT "mato grosso do sul"
+
+Deduplication order: OpenAlex, PubMed, LILACS, SciELO; by PMID, then DOI, then normalised title + year.

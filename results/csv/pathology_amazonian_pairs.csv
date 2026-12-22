@@ -1,0 +1,13 @@
+territory_a,territory_b,copapers
+BR-AMZ,GF,32
+BR-AMZ,PE-AMZ,11
+GF,PE-AMZ,3
+BR-AMZ,SR,2
+GF,SR,5
+GY,SR,2
+GF,GY,4
+BR-AMZ,GY,2
+BR-AMZ,CO-AMZ,1
+BR-AMZ,VE-AMZ,2
+GF,VE-AMZ,1
+GY,VE-AMZ,1
